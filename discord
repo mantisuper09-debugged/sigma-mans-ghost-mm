@@ -1,0 +1,4 @@
+python - <<EOF
+import discord
+print(discord.__version__)
+EOF
